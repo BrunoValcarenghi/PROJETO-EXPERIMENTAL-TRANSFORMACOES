@@ -10,8 +10,7 @@ const slideSlugs = [
     'genero-e-identidade',
     'diversidade-e-linguagem',
     'direitos-e-cidadania',
-    'convivencia-e-acolhimento',
-    'explore-nosso-material'
+    'convivencia-e-acolhimento'
 ];
 
 slides.forEach((_, idx) => {
