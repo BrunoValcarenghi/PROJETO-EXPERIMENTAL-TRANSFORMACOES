@@ -15,6 +15,13 @@ footer {
 
 }
 
+.footer-light{
+
+        background-image: url(../img/background_vertical.png);
+        background-size: cover;
+
+}
+
 .footer-logos{
 
     width: 60%;
